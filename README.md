@@ -36,4 +36,11 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=S-Marcos-S&theme=react-dark&hide_border=true&area=true" />
 </p>
 
+---
 
+<h2 align="center">Git City</h2>
+<p align="center">
+  <a href="https://www.thegitcity.com/dev/S-Marcos-S">
+    <img src="https://www.thegitcity.com/api/share-card/S-Marcos-S" alt="Meu prédio no Git City" width="640" />
+  </a>
+</p>
